@@ -1,0 +1,56 @@
+{
+  "docentes": [
+    {
+      "id": "1",
+      "nombre": "Elvis Vergara",
+      "documento": "12345678",
+      "correo": "elvis.vergara@cesde.edu.co"
+    },
+    {
+      "id": "2",
+      "nombre": "Kiara V castro",
+      "documento": "106785482",
+      "correo": "kiara.castro@cesde.edu.co"
+    },
+    {
+      "id": "3",
+      "nombre": "Sandra Hernandez",
+      "documento": "39412076",
+      "correo": "sandra.hdez@cesde.edu.co"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "fa75",
+      "nombre": "reposteria",
+      "descripcion": "aprendeiras a ciocinar",
+      "semanas": 8,
+      "precio": 240000,
+      "docenteId": "2"
+    },
+    {
+      "id": "ef7c",
+      "nombre": "Reposteria",
+      "descripcion": "aprendieras cocina y hacer postres",
+      "semanas": 8,
+      "precio": 240000,
+      "docenteId": "3"
+    },
+    {
+      "id": "b8fa",
+      "nombre": "ADSO",
+      "descripcion": "analisis y desarrolllo de software",
+      "semanas": 24,
+      "precio": 600000,
+      "docenteId": "1"
+    },
+    {
+      "id": "8233",
+      "nombre": "mermeladas",
+      "descripcion": "aprenderas a preparar las mermeladas de araza",
+      "semanas": 4,
+      "precio": 120000,
+      "docenteId": "3"
+    }
+  ]
+}
